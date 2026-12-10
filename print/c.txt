@@ -1,0 +1,163 @@
+            {
+    "status":1,
+    "message":"",
+    "fixedHeader":"",
+    "upMainJson":"Yes",
+    "htmlSetId":"profit_details_report",
+    "tableClass":"only_show table_fixed_header",
+    "sortingFunction":"profit_details_report",
+    "cSby":"",
+    "cOrd":"",
+    "divClass":"report_table",
+    "pdfType":"cell",
+    "tmeta":[
+    {"title":"Profit Details"},
+    {
+    "info":
+    [
+    {"t":"Branch","v":"All"},
+    {"t":"Range","v":"01st-Feb-2015 to 25th-Feb-2015"},
+    {"t":"Report Type","v":"All Customer"}
+    ]
+    }
+    ],
+    "thead":[{
+		"a":[{"t":"SL","pw":"8"}],
+		"b":[{"t":"BRANCH","sby":"sb_br","pw":"15"}],
+		"c":[{"t":"DATE","sby":"sb_dt","pw":"16"}],
+		"d":[{"t":"INVOICEID","sby":"sb_in","pw":"24"}],
+		"e":[{"t":"CUSTOMER","sby":"sb_cn","pw":"36"}],
+		"z":[{"t":"SALES","sby":"sb_sl","pw":"20"}],
+		"y":[{"t":"VAT & TAX","sby":"sb_vt","pw":"20"}],
+		"x":[{"t":"PAYABLDE","sby":"sb_pb","pw":"20"}],
+		"w":[{"t":"PAID","sby":"sb_pd","pw":"20"}],
+		"v":[{"t":"DUE","sby":"sb_du","pw":"20"}],
+		"u":[{"t":"COST","sby":"sb_cs","pw":"20"}],
+		"t":[{"t":"GROSS","sby":"sb_gr","pw":"20"}],
+		"s":[{"t":"PTG","sby":"sb_pt","pw":"20"}],                    "f":[{"t":"SALESPERSON","sby":"sb_sp","pw":"24"}]
+    }],
+    "tbody":[
+    {
+    "a":[{"t":"1"}],
+    "b":[{"t":"IDB"}],
+    "c":[{"t":"16-02-2015"}],
+    "d":[{"t":"IDB-INV000013","hrf":"?module=sales_details&inv_code=IDB-INV000013","trg":"b"}],
+    "e":[{"t":"IDB Sale account","hrf":"?module=ledger_statment&l_code=IDB-L00083","trg":"b"}],
+    "z":[{"t":"25,000.00","class":"amount_td"}],"y":[{"t":"1,000.00","class":"amount_td"}],"x":[{"t":"26,000.00","class":"amount_td"}],"w":[{"t":"0.00","class":"amount_td"}],"v":[{"t":"26,000.00","class":"amount_td"}],"u":[{"t":"17,500.00","class":"amount_td"}],"t":[{"t":"8,500.00","class":"amount_td"}],"s":[{"t":"48.57%","class":"amount_td"}],                            "f":[{"t":"MD.SIR"}]
+    }
+    ,                        {
+    "a":[{"t":"2"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"14-02-2015"}],
+    "d":[{"t":"UTC-INV000001","hrf":"?module=sales_details&inv_code=UTC-INV000001","trg":"b"}],
+    "e":[{"t":"All sale test","hrf":"?module=ledger_statment&l_code=UTC-L00067","trg":"b"}],
+    "z":[{"t":"500.00","class":"amount_td"}],"y":[{"t":"0.00","class":"amount_td"}],"x":[{"t":"500.00","class":"amount_td"}],"w":[{"t":"500.00","class":"amount_td"}],"v":[{"t":"0.00","class":"amount_td"}],"u":[{"t":"358.33","class":"amount_td"}],"t":[{"t":"141.67","class":"amount_td"}],"s":[{"t":"39.54%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"3"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"14-02-2015"}],
+    "d":[{"t":"UTC-INV000002","hrf":"?module=sales_details&inv_code=UTC-INV000002","trg":"b"}],
+    "e":[{"t":"Edit & Return Test","hrf":"?module=ledger_statment&l_code=UTC-L00066","trg":"b"}],
+    "z":[{"t":"3,000.00","class":"amount_td"}],"y":[{"t":"0.00","class":"amount_td"}],"x":[{"t":"3,000.00","class":"amount_td"}],"w":[{"t":"3,000.00","class":"amount_td"}],"v":[{"t":"0.00","class":"amount_td"}],"u":[{"t":"1,791.50","class":"amount_td"}],"t":[{"t":"1,208.50","class":"amount_td"}],"s":[{"t":"67.46%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"4"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000003","hrf":"?module=sales_details&inv_code=UTC-INV000003","trg":"b"}],
+    "e":[{"t":"Demo Customer 2","hrf":"?module=ledger_statment&l_code=UTC-L00076","trg":"b"}],
+    "z":[{"t":"50,000.00","class":"amount_td"}],"y":[{"t":"2,000.00","class":"amount_td"}],"x":[{"t":"52,000.00","class":"amount_td"}],"w":[{"t":"0.00","class":"amount_td"}],"v":[{"t":"52,000.00","class":"amount_td"}],"u":[{"t":"80,590.32","class":"amount_td"}],"t":[{"t":"-28,590.32","class":"amount_td"}],"s":[{"t":"-35.48%","class":"amount_td"}],                            "f":[{"t":"MD.SIR"}]
+    }
+    ,                        {
+    "a":[{"t":"5"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000004","hrf":"?module=sales_details&inv_code=UTC-INV000004","trg":"b"}],
+    "e":[{"t":"Rujel Ahmed","hrf":"?module=ledger_statment&l_code=UTC-L00077","trg":"b"}],
+    "z":[{"t":"8,000.00","class":"amount_td"}],"y":[{"t":"480.00","class":"amount_td"}],"x":[{"t":"8,480.00","class":"amount_td"}],"w":[{"t":"0.00","class":"amount_td"}],"v":[{"t":"8,480.00","class":"amount_td"}],"u":[{"t":"4,633.33","class":"amount_td"}],"t":[{"t":"3,846.67","class":"amount_td"}],"s":[{"t":"83.02%","class":"amount_td"}],                            "f":[{"t":"A.K.Anwar"}]
+    }
+    ,                        {
+    "a":[{"t":"6"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000005","hrf":"?module=sales_details&inv_code=UTC-INV000005","trg":"b"}],
+    "e":[{"t":"Salam","hrf":"?module=ledger_statment&l_code=UTC-L00078","trg":"b"}],
+    "z":[{"t":"600,000.00","class":"amount_td"}],"y":[{"t":"0.00","class":"amount_td"}],"x":[{"t":"600,000.00","class":"amount_td"}],"w":[{"t":"1,300.00","class":"amount_td"}],"v":[{"t":"598,700.00","class":"amount_td"}],"u":[{"t":"10,000.00","class":"amount_td"}],"t":[{"t":"590,000.00","class":"amount_td"}],"s":[{"t":"5,900.00%","class":"amount_td"}],                            "f":[{"t":"A.K.Anwar"}]
+    }
+    ,                        {
+    "a":[{"t":"7"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000006","hrf":"?module=sales_details&inv_code=UTC-INV000006","trg":"b"}],
+    "e":[{"t":"Salam","hrf":"?module=ledger_statment&l_code=UTC-L00078","trg":"b"}],
+    "z":[{"t":"24,000.00","class":"amount_td"}],"y":[{"t":"0.00","class":"amount_td"}],"x":[{"t":"24,000.00","class":"amount_td"}],"w":[{"t":"0.00","class":"amount_td"}],"v":[{"t":"24,000.00","class":"amount_td"}],"u":[{"t":"24,000.00","class":"amount_td"}],"t":[{"t":"0.00","class":"amount_td"}],"s":[{"t":"0.00%","class":"amount_td"}],                            "f":[{"t":"A.K.Anwar"}]
+    }
+    ,                        {
+    "a":[{"t":"8"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000007","hrf":"?module=sales_details&inv_code=UTC-INV000007","trg":"b"}],
+    "e":[{"t":"All sale test","hrf":"?module=ledger_statment&l_code=UTC-L00067","trg":"b"}],
+    "z":[{"t":"1,000.00","class":"amount_td"}],"y":[{"t":"0.00","class":"amount_td"}],"x":[{"t":"1,000.00","class":"amount_td"}],"w":[{"t":"1,000.00","class":"amount_td"}],"v":[{"t":"0.00","class":"amount_td"}],"u":[{"t":"2,829.52","class":"amount_td"}],"t":[{"t":"-1,829.52","class":"amount_td"}],"s":[{"t":"-64.66%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"9"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000008","hrf":"?module=sales_details&inv_code=UTC-INV000008","trg":"b"}],
+    "e":[{"t":"Demo Customer 2","hrf":"?module=ledger_statment&l_code=UTC-L00076","trg":"b"}],
+    "z":[{"t":"1,500.00","class":"amount_td"}],"y":[{"t":"60.00","class":"amount_td"}],"x":[{"t":"1,560.00","class":"amount_td"}],"w":[{"t":"0.00","class":"amount_td"}],"v":[{"t":"1,560.00","class":"amount_td"}],"u":[{"t":"5,659.03","class":"amount_td"}],"t":[{"t":"-4,099.03","class":"amount_td"}],"s":[{"t":"-72.43%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"10"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000009","hrf":"?module=sales_details&inv_code=UTC-INV000009","trg":"b"}],
+    "e":[{"t":"Edit & Return Test","hrf":"?module=ledger_statment&l_code=UTC-L00066","trg":"b"}],
+    "z":[{"t":"1,990.00","class":"amount_td"}],"y":[{"t":"39.80","class":"amount_td"}],"x":[{"t":"2,029.80","class":"amount_td"}],"w":[{"t":"990.00","class":"amount_td"}],"v":[{"t":"1,039.80","class":"amount_td"}],"u":[{"t":"5,659.03","class":"amount_td"}],"t":[{"t":"-3,629.23","class":"amount_td"}],"s":[{"t":"-64.13%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"11"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000010","hrf":"?module=sales_details&inv_code=UTC-INV000010","trg":"b"}],
+    "e":[{"t":"Rujel Ahmed","hrf":"?module=ledger_statment&l_code=UTC-L00077","trg":"b"}],
+    "z":[{"t":"1,100.00","class":"amount_td"}],"y":[{"t":"66.00","class":"amount_td"}],"x":[{"t":"1,166.00","class":"amount_td"}],"w":[{"t":"66.00","class":"amount_td"}],"v":[{"t":"1,100.00","class":"amount_td"}],"u":[{"t":"2,829.52","class":"amount_td"}],"t":[{"t":"-1,663.52","class":"amount_td"}],"s":[{"t":"-58.79%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"12"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000011","hrf":"?module=sales_details&inv_code=UTC-INV000011","trg":"b"}],
+    "e":[{"t":"Salam","hrf":"?module=ledger_statment&l_code=UTC-L00078","trg":"b"}],
+    "z":[{"t":"1,080.00","class":"amount_td"}],"y":[{"t":"64.80","class":"amount_td"}],"x":[{"t":"1,144.80","class":"amount_td"}],"w":[{"t":"44.00","class":"amount_td"}],"v":[{"t":"1,100.80","class":"amount_td"}],"u":[{"t":"2,829.52","class":"amount_td"}],"t":[{"t":"-1,684.72","class":"amount_td"}],"s":[{"t":"-59.54%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ,                        {
+    "a":[{"t":"13"}],
+    "b":[{"t":"UTC"}],
+    "c":[{"t":"15-02-2015"}],
+    "d":[{"t":"UTC-INV000012","hrf":"?module=sales_details&inv_code=UTC-INV000012","trg":"b"}],
+    "e":[{"t":"Salam","hrf":"?module=ledger_statment&l_code=UTC-L00078","trg":"b"}],
+    "z":[{"t":"1,100.00","class":"amount_td"}],"y":[{"t":"33.00","class":"amount_td"}],"x":[{"t":"1,133.00","class":"amount_td"}],"w":[{"t":"33.00","class":"amount_td"}],"v":[{"t":"1,100.00","class":"amount_td"}],"u":[{"t":"2,829.52","class":"amount_td"}],"t":[{"t":"-1,696.52","class":"amount_td"}],"s":[{"t":"-59.96%","class":"amount_td"}],                            "f":[{"t":"Administrator"}]
+    }
+    ],
+    "tfoot":[{
+    "a":[{"t":"&nbsp;"}],
+    "b":[{"t":"<b>TOTAL</b>"}],
+    "c":[{"t":"&nbsp;"}],
+    "d":[{"t":"&nbsp;"}],
+    "e":[{"t":"&nbsp;"}],
+    "z":[{"t":"<b>718,270.00</b>","class":"amount_td"}],"y":[{"t":"<b>3,743.60</b>","class":"amount_td"}],"x":[{"t":"<b>722,013.60</b>","class":"amount_td"}],"w":[{"t":"<b>6,933.00</b>","class":"amount_td"}],"v":[{"t":"<b>715,080.60</b>","class":"amount_td"}],"u":[{"t":"<b>161,509.62</b>","class":"amount_td"}],"t":[{"t":"<b>560,503.98</b>","class":"amount_td"}],"s":[{"t":"<b>347.04%</b>","class":"amount_td"}],                    "f":[{"t":"&nbsp;"}]
+    }],
+    "total":[{
+    "type":"table",
+    "table":{
+    "status":1,
+    "tableClass":"table table-striped",
+    "htmlSetId":"f_total",
+    "tbody":[{"a":[{"t":"<b>SALES</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>718,270.00</b>","class":"amount_td"}]},{"a":[{"t":"<b>VAT & TAX</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>3,743.60</b>","class":"amount_td"}]},{"a":[{"t":"<b>PAYABLDE</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>722,013.60</b>","class":"amount_td"}]},{"a":[{"t":"<b>PAID</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>6,933.00</b>","class":"amount_td"}]},{"a":[{"t":"<b>DUE</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>715,080.60</b>","class":"amount_td"}]},{"a":[{"t":"<b>COST</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>161,509.62</b>","class":"amount_td"}]},{"a":[{"t":"<b>GROSS</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>560,503.98</b>","class":"amount_td"}]},{"a":[{"t":"<b>PTG</b>"}],"b":[{"t":"&#58"}],"c":[{"t":"<b>347.04%</b>","class":"amount_td"}]}]
+    }
+    }]
+    }
+    

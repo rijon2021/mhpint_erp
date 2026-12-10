@@ -1,0 +1,10 @@
+<ul>
+    <li>
+        <ul>
+            <?php    
+                $erp->leftMenuLiCreate(21,'moduls','Module',$pUrl);
+                $erp->leftMenuLiCreate(71,'permissions','Permisssions',$pUrl);
+            ?>
+        </ul>
+    </li>
+</ul>

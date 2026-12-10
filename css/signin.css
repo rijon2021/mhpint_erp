@@ -1,0 +1,159 @@
+/*------------------------------------------------------------------
+Bootstrap Admin Template by EGrappler.com
+------------------------------------------------------------------*/
+
+
+
+
+
+.account-container {
+	width: 380px; 
+	display: block;
+	margin: 60px auto 0 auto;
+	
+	background: #f9f9f9;
+	
+	border: 1px solid #d5d5d5;
+	
+	-webkit-border-radius: 5px;
+	-moz-border-radius: 5px;
+	border-radius: 5px;
+
+	box-shadow:  0px 0px 2px #dadada, inset 0px -3px 0px #e6e6e6;
+}
+
+.login_content {
+	padding: 16px 28px 23px !important;
+}
+.login_header {
+  border-bottom: 1px solid #ccc;
+  margin: -15px -28px 20px;
+  text-align: center;
+  background: #ececec;
+  padding-top:5px;
+}
+.login_header img{
+	text-align:center;
+	margin:0 auto;
+	width:70%;
+}
+.login_header h1{
+	margin-top:5px;
+	font-size:22px;
+	color:#777;
+}
+
+.login-fields {
+	
+}
+
+.login-fields .field {
+	margin-bottom: 1.25em !important;
+}
+
+.login-fields label {
+	display: none !important;
+}
+
+.login-fields input[type="text"], .login-fields input[type="password"]{
+	font-size: 15px !important;
+	color: #8e8d8d !important;
+	padding:0 15px 0 50px !important;
+	background-color: #fdfdfd !important;
+	width:258px !important;
+	display: block !important;
+	margin: 0 !important;
+	box-shadow: inset 2px 2px 4px #f1f1f1 !important;
+}
+.login-fields input {
+	font-size: 15px !important;
+	color: #8e8d8d !important;
+	padding:0 15px 0 50px !important;
+	background-color: #fdfdfd !important;
+	width:258px !important;
+	display: block !important;
+	margin: 0 !important;
+	box-shadow: inset 2px 2px 4px #f1f1f1 !important;
+}
+
+.username-field { 
+	background: url(images/user.png) no-repeat;
+	height:35px !important;
+	font-size: 15px !important;
+	color: #8e8d8d !important;
+	padding: 5px 15px 5px 50px !important;
+	background-color: #fdfdfd !important;
+	width: 322px !important;
+	display: block !important;
+	margin: 0 !important;
+	box-shadow: inset 2px 2px 4px #f1f1f1 !important;
+ }
+
+.password-field { background: url(images/password.png) no-repeat;height:35px !important; }
+
+
+
+
+.login-actions {
+	float: left !important;
+	
+	width: 100% !important;
+	
+	margin-top: -1em !important;
+	margin-bottom: 1.25em !important;
+}
+
+.login-social {
+	float: left !important;
+	
+	padding: 10px 0 15px !important;
+	
+	border: 1px dotted #CCC !important;
+	border-right: none !important;
+	border-left: none !important;	
+}
+
+span.login-checkbox {
+	float: left;
+	margin-top: 31px !important;
+}
+
+span.login-checkbox > input[type='checkbox'] {
+    opacity: 0 !important;
+    float: left !important;
+    width: 15px !important;
+}
+
+span.login-checkbox > input[type='checkbox'] + label {    
+    clear: none !important;
+    
+	height: 15px !important; 
+	display: block !important;
+    padding: 0 0 0 22px !important;
+    margin: 0 !important;
+    
+    font-size: 12px !important;
+    line-height: 1.2em !important;
+    
+    background: url(images/check.png) no-repeat 0 0;
+    
+    cursor: pointer !important;
+}
+
+span.login-checkbox > input[type='checkbox']:checked + label {	
+	background-position: 0 -15px !important;
+}
+
+
+
+.button {
+  border-radius: 3px !important;
+  display: inline-block !important;
+  float: right !important;
+  font-size: 16px;
+  margin-top: 18px !important;
+  padding: 9px 22px;
+}
+
+
+
