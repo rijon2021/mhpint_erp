@@ -937,7 +937,7 @@ class PHPExcel_Writer_Excel2007_Chart extends PHPExcel_Writer_Excel2007_WriterPa
 	private function _writePlotSeriesValues( $plotSeriesValues,
 											 $objWriter,
 											 $groupType,
-											 $dataType='str',
+											 $dataType,
 											 PHPExcel_Worksheet $pSheet
 										   )
 	{

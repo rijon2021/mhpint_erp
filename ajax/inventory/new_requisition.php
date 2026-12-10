@@ -83,7 +83,7 @@
     //if(!isset($error)){$error=__LINE__;}
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(isset($trStart)){
-        if(!isset($error)){$ac='COMMIT';}else{$ac='ROLLBACK';}mysql_query($ac);
+        if(!isset($error)){$ac='COMMIT';}else{$ac='ROLLBACK';}mysqli_query($GLOBALS['connection'], $ac);
     }
     if(isset($np)&&!isset($error)){echo 's|'.$rqID.'|';}else{echo 'e|none|';}
     show_msg();

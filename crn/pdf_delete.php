@@ -19,7 +19,7 @@
             if($lastModifide<$lastTime){unlink($d);}
         }
     }
-    mysql_query('delete from '.$general->table(58).' where jdCreateTime < '.strtotime('-1 hour'));
+    mysqli_query($GLOBALS['connection'], 'delete from '.$general->table(58).' where jdCreateTime < '.strtotime('-1 hour'));
     $dbhost = DB_SERVER;
     $dbuser = DB_USERNAME;
     $dbpass = DB_PASSWORD;

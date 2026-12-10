@@ -131,7 +131,7 @@
         $this->CreateTextBox('For Multilink International Co. Ltd.',-213,$st,80,10,8);
         }
         }*/
-        public function CreateTextBox($textval, $x=0, $y, $width = 0, $height = 10, $fontsize = 8, $fontstyle = '', $align = 'L') {
+        public function CreateTextBox($textval, $x, $y, $width = 0, $height = 10, $fontsize = 8, $fontstyle = '', $align = 'L') {
             $this->SetXY($x+$this->leftMargin,$y); // 7 = margin left 
             $this->SetFont(INVOICE_FONT_NAME, $fontstyle, $fontsize);
             $this->Cell($width, $height, $textval, 0, false, $align);

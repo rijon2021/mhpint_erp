@@ -50,7 +50,7 @@
         }
         if(!isset($error)){if(empty($dProducts)){$error=__LINE__;SetMessage(111,'Product List');}}
         if(!isset($error)){
-            mysql_query('SET AUTOCOMMIT=0;');mysql_query('START TRANSACTION;');$trStart=1;
+            mysqli_query($GLOBALS['connection'], 'SET AUTOCOMMIT=0;');mysqli_query($GLOBALS['connection'], 'START TRANSACTION;');$trStart=1;
             $data=array(
                 'sID'           => $sID,
                 'dType'         => DELIVERY_STATUS_PARTIAL_DRAFT,
@@ -107,7 +107,7 @@
 //    if(!isset($error)){$error=__LINE__;}
     if(isset($trStart)){
         if(!isset($error)){SetMessage(119);$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(!isset($error)){echo 's|';}else{echo 'e|';}

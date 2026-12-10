@@ -118,7 +118,7 @@
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(isset($nt)){
         $ac=(!isset($error))?'COMMIT':'ROLLBACK';
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(isset($np)){echo 's|';}else{echo 'e|';}
     show_msg();

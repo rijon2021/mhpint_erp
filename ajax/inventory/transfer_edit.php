@@ -104,7 +104,7 @@
     print_r($pRemarks);
     if(isset($trStart)){
         if(!isset($error)&&isset($np)){$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(isset($np)){echo 's|';}else{echo 'e|';}

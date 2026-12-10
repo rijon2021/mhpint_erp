@@ -34,7 +34,11 @@
             $updateRecordsArray     = $_POST['recordsArray'];
             foreach ($updateRecordsArray as $rv) {
                 $query = "UPDATE ".$table." SET ".$t_ord." = " . $cOrder . " WHERE ".$t_id." = " . $rv;
-                mysql_query($query) or die();
+                if (!mysqli_query($GLOBALS['connection'], $query)) {
+                    error_log('Failed to update order: ' . mysqli_error($GLOBALS['connection']));
+                    http_response_code(500);
+                    exit('Unable to update order.');
+                }
                 $cOrder++;
             }
         }

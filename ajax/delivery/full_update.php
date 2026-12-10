@@ -80,7 +80,7 @@
 
     if(isset($trStart)){
         if(!isset($error)){SetMessage(119);$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(!isset($error)){echo 's|';}else{echo 'e|'.$error;}

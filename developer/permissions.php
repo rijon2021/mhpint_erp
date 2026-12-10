@@ -15,7 +15,7 @@
                 $where=array('perID'=>$perID);
                 $update=$db->update($general->table(19),$data,$where);
                 if($update){$general->redirect($pUrl,30,'Permission Description');}else{SetMessage(66);}
-                //echo mysql_error();
+                //echo mysqli_error($GLOBALS['connection']);
             }
         }
         $data = array($pUrl=>$rModule['cmTitle'],'javascript:void()'=>$m['perDesc'],1=>'Edit');$general->breadcrumb($data);
@@ -64,7 +64,7 @@
                     );
                     $insert=$db->insert($general->table(19),$data);
                     if($insert){$general->redirect($pUrl,29,'Permission');}else{SetMessage(66);}
-                    echo mysql_error();
+                    echo mysqli_error($GLOBALS['connection']);
                 }
             }
             show_msg();

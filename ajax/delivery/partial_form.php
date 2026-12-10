@@ -6,7 +6,7 @@
         echo 'Invalid sell ' ;
     }
     if($s['sDeleviry']==0){
-        mysql_query('SET AUTOCOMMIT=0;');mysql_query('START TRANSACTION;');
+        mysqli_query($GLOBALS['connection'], 'SET AUTOCOMMIT=0;');mysqli_query($GLOBALS['connection'], 'START TRANSACTION;');
         $data=array('sDeleviry'=>DELIVERY_STATUS_PARTIAL_DRAFT);
         $where=array('sID'=>$sID);
         $update=$db->update($general->table(30),$data,$where);
@@ -15,7 +15,7 @@
             echo 'Some problem there.';
         }
         $ac=(!isset($error))?'COMMIT':'ROLLBACK';
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     elseif($s['sDeleviry']==DELIVERY_STATUS_FULL_COMPLETE){
         echo 'This Invoice already Full Delivery complete.<br>';

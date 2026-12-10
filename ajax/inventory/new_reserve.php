@@ -14,7 +14,7 @@
         $comData    = array('pID'=>$pID,'bID'=>$bID);
         $comWhere   = 'where pID='.$pID.' and bID='.$bID;
         //check reserve stock
-        mysql_query('SET AUTOCOMMIT=0;');mysql_query('START TRANSACTION;');$trStart=1;
+        mysqli_query($GLOBALS['connection'], 'SET AUTOCOMMIT=0;');mysqli_query($GLOBALS['connection'], 'START TRANSACTION;');$trStart=1;
         $stData = $db->getRowData($general->table(51),$comWhere);
         if(empty($stData)){
             $insert = $db->insert($general->table(51),$comData);
@@ -45,7 +45,7 @@
     }
     if(isset($trStart)){
         if(isset($np)){$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(isset($np)){echo 's|';}else{echo 'e|'.@$error;}
     show_msg();

@@ -13,7 +13,7 @@
         $comWhere = array('pID'=>$pID,'bID'=>$bID);
         $stOut = $r['stockOut']+$rsv_back_qty;
         $stData=$erp->productStockByID($pID,$bID);
-        mysql_query('SET AUTOCOMMIT=0;');mysql_query('START TRANSACTION;');$trStart=1;
+        mysqli_query($GLOBALS['connection'], 'SET AUTOCOMMIT=0;');mysqli_query($GLOBALS['connection'], 'START TRANSACTION;');$trStart=1;
         $rStUp = $erp->productRsvDetailsUpdate($srdID,$stOut,$rsv_back_remarks);
         if($rStUp==true){
             $rstLogUp=$erp->productRsvStockLogCreate($srdID,PRODUCT_ST_CH_BY_RESERVE_OUT,$rsv_back_qty,UID,$rsv_back_remarks);
@@ -33,7 +33,7 @@
             }else{SetMessage(66);$error=__LINE__;}
         }else{SetMessage(66);$error=__LINE__;}
     }
-    if(isset($trStart)){if(isset($np)){$ac='COMMIT';}else{$ac='ROLLBACK';}mysql_query($ac);}
+    if(isset($trStart)){if(isset($np)){$ac='COMMIT';}else{$ac='ROLLBACK';}mysqli_query($GLOBALS['connection'], $ac);}
     if(isset($np)){echo 's|';}else{echo 'e|'.@$error;}
     show_msg();
 ?><script type="text/javascript">$(document).ready(function(){$(".hideit").click(function(){$(this).hide(700);});});</script>

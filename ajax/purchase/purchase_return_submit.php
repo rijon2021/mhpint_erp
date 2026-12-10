@@ -167,7 +167,7 @@
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(63,'Error Line : '.$error);}}
     if(isset($trStart)){
         if(!isset($error)){$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if(isset($rs)&&!isset($error)){echo 's|';}else{echo 'e|';}
     show_msg();

@@ -27,7 +27,7 @@
             }else{$error=__LINE__;}
         }else{$error=__LINE__;}
         $ac=(!isset($error))?'COMMIT':'ROLLBACK';
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     elseif($s['sDeleviry']==DELIVERY_STATUS_FULL_DRAFT){
         $d=$db->get_rowData($general->table(55),'sID',$sID);

@@ -3,13 +3,13 @@
     date_default_timezone_set('Asia/Dhaka');
     header('Content-Type: text/html; charset=utf-8');
     define('DB_SERVER', 'localhost');
-    if($_SERVER['SERVER_NAME']=='192.168.1.91'){define('LOCAL_SERVER_NAME',$_SERVER['SERVER_NAME']);}
+    if($_SERVER['SERVER_NAME']=='http://mhpint_erp.local'){define('LOCAL_SERVER_NAME',$_SERVER['SERVER_NAME']);}
     else{define('LOCAL_SERVER_NAME','localhost');}
 
     if($_SERVER['SERVER_NAME'] ==LOCAL_SERVER_NAME){
         define('DB_USERNAME', 'root');
         define('DB_PASSWORD', '');
-        define('DB_DATABASE', 'mhp_erp');
+        define('DB_DATABASE', 'mhperp');
     }
     else{
         define('DB_USERNAME', 'mhpint_erpmain');
@@ -44,10 +44,7 @@
             }
         }
         else {
-            if(get_magic_quotes_gpc()) {
-                $input = stripslashes($input);
-            }
-            $input  = cleanInput($input);
+            $input  = cleanInput((string)$input);
             $output = mysqli_real_escape_string($GLOBALS['connection'],trim($input));
             $output = preg_replace('/\s+/', ' ',$output);
         }

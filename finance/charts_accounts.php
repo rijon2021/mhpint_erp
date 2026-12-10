@@ -25,7 +25,7 @@
                 $where=array('caID'=>$caID);
                 $update=$db->update($general->table(62),$data,$where);
                 if($update){$general->redirect($pUrl,29,'Chart of Accounts');}else{SetMessage(66);}
-                //                    echo mysql_error();
+                //                    echo mysqli_error($GLOBALS['connection']);
             }
         }
         $data = array($pUrl=>$rModule['cmTitle'],'javascript:void()'=>$ca['caTitle'],1=>'Edit');$general->breadcrumb($data);

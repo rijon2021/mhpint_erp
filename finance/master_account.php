@@ -82,7 +82,7 @@ else{
                 );
                 $insert=$db->insert($general->table(61),$data);
                 if($insert){$general->redirect($pUrl,29,'Master account');}else{SetMessage(66);}
-                //                                    echo mysql_error();
+                //                                    echo mysqli_error($GLOBALS['connection']);
             }
         }
         ?>

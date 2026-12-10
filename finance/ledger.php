@@ -137,7 +137,7 @@
                     $where=array('lID'=>$lID);
                     $update=$db->update($general->table(64),$data,$where);
                     if($update){$general->redirect($pUrl,29,'Ladger');}else{SetMessage(66);}
-                    //                                    echo mysql_error();
+                    //                                    echo mysqli_error($GLOBALS['connection']);
                 }
             }
             if(in_array($l['bID'],$opEditStatus)){

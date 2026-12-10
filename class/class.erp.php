@@ -959,7 +959,7 @@
                     $ac='COMMIT';
                     if($newTransection=='Yes'){SetMessage(148);}
                 }else{$ac='ROLLBACK';}
-                //mysql_query($ac);
+                //mysqli_query($GLOBALS['connection'], $ac);
                 
                 mysqli_query($GLOBALS['connection'],$ac);
             }

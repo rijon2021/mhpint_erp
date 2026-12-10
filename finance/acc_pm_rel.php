@@ -49,7 +49,7 @@
                 $where=array('lID'=>$lID);
                 $update=$db->update($general->table(64),$data,$where);
                 if($update){$general->redirect($pUrl,29,'Ladger');}else{SetMessage(66);}
-                //echo mysql_error();
+                //echo mysqli_error($GLOBALS['connection']);
             }
         }
         $data = array($pUrl=>$rModule['cmTitle'],1=>'Edit');$general->breadcrumb($data);

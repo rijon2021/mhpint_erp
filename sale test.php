@@ -267,7 +267,7 @@
                         $data['sRepBy']=$draft['sRepBy'];
                     }
                     else{
-                        $data['sRepBy']=$c['']
+                        $data['sRepBy']=$c['cRepBy'];
                     }
                 }
 
@@ -348,7 +348,7 @@
     if(SHOW_ERROR_LINE=='Yes'){if(isset($error)){SetMessage(array(63,'Error Line : '.$error));}}
     if(isset($trStart)){
         if(!isset($error)){$ac='COMMIT';}else{$ac='ROLLBACK';}
-        mysql_query($ac);
+        mysqli_query($GLOBALS['connection'], $ac);
     }
     if($save_type!='draft'){
         if(isset($trStart)){
